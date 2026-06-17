@@ -1,0 +1,24 @@
+# Python dependencies for running Llama_exp.ipynb (LLM quantization/fine-tuning).
+# NOTE: install torch first from the CPU wheel index if you have no GPU:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
+datasets
+evaluate
+pandas
+peft
+scikit-learn
+python-dotenv
+optimum
+accelerate
+huggingface_hub
+sentencepiece
+
+# Jupyter (the notebook is the entry point for this project).
+jupyter
+notebook
+ipykernel
+
+# GPU-ONLY (not installable/usable without CUDA; required only to actually run
+# the GPTQ 4-bit quantization cells of the notebook):
+# auto-gptq
